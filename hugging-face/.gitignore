@@ -1,0 +1,8 @@
+# Private chats, the name list and anything generated from them
+*.txt
+data/
+
+# Trained models can repeat private chats
+my-gpt2*/
+
+__pycache__/
